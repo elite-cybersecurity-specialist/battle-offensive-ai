@@ -2,6 +2,10 @@
 
 **Pentest . Remediate . Harden . Improvise**
 
+> **Defend where they cannot attack, and attack where they cannot defend.**
+>
+> Adapted from Sun Tzu, *The Art of War*, Chapter VI, “Weak Points and Strong.” [1910 Lionel Giles translation](https://www.gutenberg.org/files/66706/66706-h/66706-h.htm).
+
 ### Autonomous Offensive Cybersecurity Intelligence & Self-Learning Penetration Testing
 
 **Developed by Yuhisern Navaratnam — Cybersecurity Engineer, Elite Cybersecurity Specialist, Malaysia.**
