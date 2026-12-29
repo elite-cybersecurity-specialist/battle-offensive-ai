@@ -1,5 +1,7 @@
 # BATTLE OFFENSIVE AI
 
+**Pentest . Remediate . Harden . Improvise**
+
 ### Autonomous Offensive Cybersecurity Intelligence & Self-Learning Penetration Testing
 
 **Developed by Yuhisern Navaratnam — Cybersecurity Engineer, Elite Cybersecurity Specialist, Malaysia.**
